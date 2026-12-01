@@ -58,12 +58,9 @@
  },
  "aroma-zone": {
   "doubts": [],
-  "statut": "Eurazeo majoritaire depuis juil. 2021. Négociation exclusive avec Partners Group (août 2026), feu vert de la Commission européenne (sept. 2026), closing non confirmé.",
-  "these": "Sortie en cours : Eurazeo Capital IV cède à Partners Group, Eurazeo Capital V réinvestit en minoritaire. Plus un lead de sortie qu'une cible : utile pour suivre le closing et approcher le nouvel actionnaire.",
-  "override": {
-   "ref_fund": "Eurazeo (Eurazeo Capital IV)"
-  },
-  "priorite": "Haute",
+  "statut": "Cession finalisée le 17/11/2026 : Partners Group majoritaire, Eurazeo réinvestit 228 M€ via Eurazeo Capital V (produit brut 577 M€ pour Eurazeo).",
+  "these": "Sortie d'Eurazeo réalisée ; Partners Group vient d'entrer : pas de nouvelle sortie avant plusieurs années. Utile pour approcher le nouvel actionnaire.",
+  "priorite": "Basse",
   "positionnement": "Grand public"
  },
  "axilone": {
@@ -1048,5 +1045,170 @@
   "statut": "Garibaldi Participations est minoritaire depuis le LBO bis de 2022 d'un groupe familial lyonnais de bijouterie-horlogerie haut de gamme.",
   "these": "Petite taille et contrôle familial : sortie du minoritaire possible vers 2027-2028, intérêt limité.",
   "priorite": "Basse"
+ },
+ "lumene-group-lumene-cutrin-ida-warg-beauty": {
+  "doubts": [
+   "Le véhicule Verdane (Freya X) et le vendeur de 2021 (Langholm) ne sont cités que par des sources secondaires non lues.",
+   "Closing de l'entrée de Creades non vérifié."
+  ],
+  "statut": "Verdane (Freya X) majoritaire depuis 2021.",
+  "these": "Verdane est entré en 2021 et a déjà réalisé une sortie partielle en 2025: la cession du solde est logique à horizon 2026-2027.",
+  "priorite": "Moyenne",
+  "positionnement": "Grand public"
+ },
+ "maria-nila": {
+  "doubts": [
+   "Pourcentage détenu par L Catterton non publié.",
+   "Ville du siège non lue (sud de la Suède)."
+  ],
+  "statut": "L Catterton (fonds Europe) minoritaire depuis 2023-09.",
+  "these": "Minorité L Catterton depuis 2023: sortie ou montée au capital possible vers 2027-2028.",
+  "priorite": "Moyenne",
+  "positionnement": "Premium"
+ },
+ "berioska-babaria": {
+  "doubts": [
+   "Véhicule Corpfin précis et pourcentage non publiés.",
+   "Aucune source lue postérieure à 2019 sur l'actionnariat: détention actuelle par Corpfin à reconfirmer."
+  ],
+  "statut": "Corpfin Capital majoritaire depuis 2019-12.",
+  "these": "Corpfin Capital est entré fin 2019: sept ans de détention, au-delà de la durée habituelle d'un LBO.",
+  "priorite": "Haute",
+  "positionnement": "Grand public"
+ },
+ "groupe-pbi-probeautic-institut": {
+  "doubts": [
+   "Part détenue par Initiative & Finance (majoritaire ou minoritaire) non publiée.",
+   "SIREN non confirmé via l'API Recherche d'entreprises (seule PBI DISTRIBUTION, Signes, cessée, trouvée).",
+   "Une sortie de M Capital Partners en 2021 n'est citée que par un extrait CFNEWS (non lu)."
+  ],
+  "statut": "Initiative & Finance rôle non publié depuis 2023-07.",
+  "these": "OBO de 2023: sortie peu probable avant 2027-2028, mais stratégie de croissance externe en cours.",
+  "priorite": "Basse",
+  "positionnement": "Premium"
+ },
+ "veralab-estetista-cinica": {
+  "doubts": [
+   "Ville du siège non lue.",
+   "Vendeur des titres non précisé."
+  ],
+  "statut": "Peninsula Capital minoritaire depuis 2024-01.",
+  "these": "Minorité de Peninsula depuis janvier 2024: liquidité attendue à moyen terme (2027-2029).",
+  "priorite": "Basse",
+  "positionnement": "Premium"
+ },
+ "la-bottega-la-bottega-collective": {
+  "doubts": [
+   "Pourcentage de Three Hills non publié (instrument mixte capital préférentiel / equity).",
+   "Fabrication en propre non confirmée; maillon « Distribution & retail » retenu par défaut.",
+   "Dirigeant opérationnel (CEO) non nommé."
+  ],
+  "statut": "Three Hills minoritaire depuis 2024-05.",
+  "these": "Three Hills (capital flexible) est entré en 2024 avec du capital préférentiel: refinancement ou sortie possible à horizon 2028-2029.",
+  "priorite": "Basse",
+  "positionnement": "Luxe & prestige"
+ },
+ "evoluderm": {
+  "doubts": [
+   "Pourcentage de NextStage AM non publié.",
+   "Rattachement du SIREN 451020549 (C2J, sigle EVOLUDERM) à la société investie à confirmer (présidée par la holding EVOLUNEXT)."
+  ],
+  "statut": "NextStage AM (NextStage Evergreen, FPCI Pépites & Territoires by AXA et NextStage AM, NextStage Capital Entrepreneur) minoritaire depuis 2026-01.",
+  "these": "Entrée de NextStage AM en janvier 2026: sortie peu probable avant 2030, à suivre comme cible future.",
+  "priorite": "Basse",
+  "positionnement": "Grand public"
+ },
+ "ganni": {
+  "doubts": [
+   "Pourcentage exact détenu en 2026 non publié (51 % selon la presse en 2017)",
+   "Date de l'article dontt.dk non affichée (images datées d'avril 2026)"
+  ],
+  "statut": "L Catterton majoritaire depuis 2017-12.",
+  "these": "Processus de vente confié à Rothschild en 2026 après une première tentative en 2022, au bout de neuf ans de détention par L Catterton.",
+  "priorite": "Haute",
+  "positionnement": "Premium"
+ },
+ "arlettie": {
+  "doubts": [
+   "Closing non confirmé par une source lue (attendu juin-juillet 2026)",
+   "Vendeurs non nommés dans les communiqués lus (sortie de Capza Transition et BNP Paribas Développement évoquée seulement dans un titre de presse payante)",
+   "Le CA de 265 M€ en 2025 cité dans la presse n'a pas été lu dans une source accessible"
+  ],
+  "statut": "PAI Partners (PAI Mid-Market Fund II) majoritaire depuis 2026-06.",
+  "these": "Entrée récente de PAI (2026) : pas de sortie attendue avant plusieurs années.",
+  "priorite": "Basse",
+  "positionnement": "Luxe & prestige"
+ },
+ "autry-autry-international": {
+  "doubts": [
+   "Siège (ville) non confirmé par une source lue",
+   "CA de 150 M cité en 2026 sans année ni devise : non retenu"
+  ],
+  "statut": "Style Capital majoritaire depuis 2024-03.",
+  "these": "Détention par Style Capital depuis 2024 et nouveau DG en 2026 : sortie plausible vers 2028-2029 si la croissance se poursuit.",
+  "priorite": "Basse",
+  "positionnement": "Premium"
+ },
+ "monica-vinader": {
+  "doubts": [
+   "Pourcentage exact de Bridgepoint non publié (une base de données parle de participation minoritaire)",
+   "Ville du siège non confirmée par une source lue"
+  ],
+  "statut": "Bridgepoint Development Capital IV majoritaire depuis 2023-03.",
+  "these": "Fonds de capital développement entré en 2023 : fenêtre de sortie classique 2027-2028.",
+  "priorite": "Moyenne",
+  "positionnement": "Premium"
+ },
+ "pm-studio-group": {
+  "doubts": [
+   "Participation d'Andera (environ 40 %) minoritaire : identité de l'actionnaire de référence après le LBO non confirmée",
+   "Rattachement du SIREN 504661992 (créé en 2008) à la société décrite : à confirmer"
+  ],
+  "statut": "Andera Partners (Andera Expansion) minoritaire depuis 2024-11.",
+  "these": "Plateforme de consolidation sous LBO depuis fin 2024 qui accélère par build-up : sortie plausible vers 2028-2029.",
+  "priorite": "Basse",
+  "positionnement": "Luxe & prestige"
+ },
+ "pt-torino-cover50": {
+  "doubts": [
+   "Retrait de cote de Cover50 après l'OPA non confirmé",
+   "Vendeurs non nommés",
+   "CA non trouvé dans une source lue"
+  ],
+  "statut": "Made in Italy Fund (Quadrivio & Pambianco), via Fine Sun majoritaire depuis 2023-03.",
+  "these": "Le premier Made in Italy Fund est en phase de cessions (Autry, MOHD vendus) : PT Torino fait partie des actifs restants à céder.",
+  "priorite": "Moyenne",
+  "positionnement": "Luxe & prestige"
+ },
+ "filippo-de-laurentiis-ferrante-brands": {
+  "doubts": [
+   "Ville du siège actuel non confirmée (fondée à Pescara)"
+  ],
+  "statut": "Lifestyle Fund II / Made in Italy Fund II (Quadrivio & Pambianco) majoritaire depuis 2024-04.",
+  "these": "Entrée en 2024 du second fonds Made in Italy : sortie peu probable avant 2028.",
+  "priorite": "Basse",
+  "positionnement": "Luxe & prestige"
+ },
+ "gcds": {
+  "doubts": [
+   "Pourcentage détenu non publié",
+   "Direction actuelle à vérifier (un directeur général, Luca Gori, est cité dans un titre de 2023, non lu)",
+   "Aucun chiffre d'affaires dans une source lue"
+  ],
+  "statut": "Made in Italy Fund (Quadrivio & Pambianco) majoritaire depuis 2020-11.",
+  "these": "Six ans de détention par le premier Made in Italy Fund, qui a commencé ses cessions : sortie probable à court terme.",
+  "priorite": "Haute",
+  "positionnement": "Premium"
+ },
+ "demeglio": {
+  "doubts": [
+   "Maillon ambigu : marque propre et fabrication B2B (sous-traitance pour des maisons non confirmée)",
+   "Année exacte du CA de 28 M€ non précisée dans le communiqué (chiffre à mai 2025)",
+   "Acquisition de RF Jewels (juillet 2025) vue seulement dans un titre, non lue"
+  ],
+  "statut": "EQUITA Smart Capital – ELTIF (EQUITA Capital SGR) minoritaire depuis 2025-05.",
+  "these": "Fonds ELTIF minoritaire entré en 2025 : sortie attendue vers 2029-2030.",
+  "priorite": "Basse",
+  "positionnement": "Luxe & prestige"
  }
 }

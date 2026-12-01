@@ -1,0 +1,449 @@
+{
+ "companies": [
+  {
+   "company": "Ganni",
+   "country": "DK",
+   "secteur": "Prêt-à-porter",
+   "maillon": "Marque",
+   "positionnement": "Premium",
+   "sub_segment": "Prêt-à-porter féminin contemporain scandinave, accessoires et chaussures",
+   "hq_city": "Copenhague",
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "L Catterton",
+     "role": "majoritaire",
+     "entry_date": "2017-12",
+     "deal_type": "Capital développement / prise de contrôle (51 %)",
+     "seller": "Fondateurs (Ditte et Nicolaj Reffstrup), conditions non publiées",
+     "source_url": "https://www.theindustry.fashion/ganni-could-be-sold-by-owner-l-catterton-for-700m/",
+     "source_title": "Ganni could be sold by owner L Catterton for $700 million",
+     "source_date": "2022-07-01"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Hans Hoegstedt",
+    "title": "Directeur général par intérim (remplace Laura du Rusquec, 2026)",
+    "source_url": "https://dontt.dk/?p=111432"
+   },
+   "key_figures": [
+    {
+     "metric": "Réseau",
+     "value": "plus de 400 revendeurs premium dans 20 pays, 21 boutiques en propre (annonce L Catterton)",
+     "year": "2017",
+     "source_url": "https://prnewswire.com/news-releases/l-catterton-to-partner-with-ganni-to-continue-building-the-danish-fashion-brand-on-a-global-scale-300571422.html"
+    }
+   ],
+   "exit_signals": [
+    {
+     "fact": "Première tentative de cession : Lazard mandaté par L Catterton, offres non engageantes attendues le 25 juillet, valorisation évoquée 500-700 M$ (Reuters) ; pas de transaction",
+     "date": "2022-07",
+     "source_url": "https://www.theindustry.fashion/ganni-could-be-sold-by-owner-l-catterton-for-700m/"
+    },
+    {
+     "fact": "Rothschild & Co chargé de trouver un nouvel actionnaire pour le compte de L Catterton ; une transaction « pourrait ne pas être loin »",
+     "date": "2026-04",
+     "source_url": "https://dontt.dk/?p=111432"
+    },
+    {
+     "fact": "Départ de la DG Laura du Rusquec après deux ans ; Hans Hoegstedt nommé à titre temporaire pendant le processus de vente",
+     "date": "2026-04",
+     "source_url": "https://dontt.dk/?p=111432"
+    }
+   ],
+   "notes": "L Catterton détient la majorité depuis décembre 2017 (51 % selon la presse). Les fondateurs Reffstrup restent impliqués (direction artistique et développement). Neuf ans de détention : sortie attendue."
+  },
+  {
+   "company": "Arlettie",
+   "country": "FR",
+   "secteur": "Luxe multi-secteurs",
+   "maillon": "Distribution & retail",
+   "positionnement": "Luxe & prestige",
+   "sub_segment": "Ventes privées, ventes au personnel et déstockage pour marques de luxe (showrooms Paris, Londres, Milan, New York et en ligne)",
+   "hq_city": "Paris",
+   "website": null,
+   "siren": "478130388",
+   "funds": [
+    {
+     "name": "PAI Partners (PAI Mid-Market Fund II)",
+     "role": "majoritaire",
+     "entry_date": "2026-06",
+     "deal_type": "LBO tertiaire (accord signé, closing attendu début juillet 2026)",
+     "seller": null,
+     "source_url": "https://www.paipartners.com/wp-content/uploads/2026/06/arlettie-press-release.pdf",
+     "source_title": "PAI Partners to acquire a majority stake in Arlettie",
+     "source_date": "2026-06-03"
+    }
+   ],
+   "previous_owners": [
+    {
+     "name": "CAPZA Transition (aux côtés de l'investisseur historique BNP Paribas Développement ; fondateurs restés majoritaires)",
+     "entry": "2023-06",
+     "exit": null,
+     "source_url": "https://www.clipperton.com/wp-content/uploads/2023/06/20230608_CP_ARLETTIExCAPZA.pdf"
+    }
+   ],
+   "ceo": {
+    "name": "Muryel Lanneau et Thibaut Caillemer du Ferrage",
+    "title": "Cofondateurs et codirigeants",
+    "source_url": "https://www.clipperton.com/wp-content/uploads/2023/06/20230608_CP_ARLETTIExCAPZA.pdf"
+   },
+   "key_figures": [
+    {
+     "metric": "CA prévu",
+     "value": "environ 85 M€",
+     "year": "2023",
+     "source_url": "https://www.clipperton.com/wp-content/uploads/2023/06/20230608_CP_ARLETTIExCAPZA.pdf"
+    },
+    {
+     "metric": "Marques partenaires",
+     "value": "plus de 220 ; CA plus que triplé en quatre ans",
+     "year": "2026",
+     "source_url": "https://www.paipartners.com/wp-content/uploads/2026/06/arlettie-press-release.pdf"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Les fondateurs restent associés. SIREN 478130388 = Arlettie Paris (société opérationnelle) ; la holding Arlettie SAS (830662680) a pour présidente INVITATION TOPCO selon le registre, ce qui est cohérent avec le nouveau montage."
+  },
+  {
+   "company": "Autry (Autry International)",
+   "country": "IT",
+   "secteur": "Chaussures",
+   "maillon": "Marque",
+   "positionnement": "Premium",
+   "sub_segment": "Sneakers premium d'inspiration vintage, extension vers l'activewear",
+   "hq_city": null,
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Style Capital",
+     "role": "majoritaire",
+     "entry_date": "2024-03",
+     "deal_type": "LBO secondaire (50,2 %)",
+     "seller": "Made in Italy Fund (Quadrivio & Pambianco)",
+     "source_url": "https://www.quadriviogroup.com/en/media/press-review/style-capital-snaps-autry-launches-retail-expansion-plan",
+     "source_title": "Style Capital snaps Autry, launches retail expansion plan",
+     "source_date": "2024-03-12"
+    },
+    {
+     "name": "Made in Italy Fund II (Quadrivio & Pambianco)",
+     "role": "minoritaire",
+     "entry_date": "2024-03",
+     "deal_type": "Réinvestissement (environ 8 %)",
+     "seller": null,
+     "source_url": "https://fashionunited.uk/news/business/style-capital-acquires-majority-stake-in-sneaker-brand-autry/2024031174540",
+     "source_title": "Style Capital acquires majority stake in sneaker brand Autry",
+     "source_date": "2024-03-11"
+    }
+   ],
+   "previous_owners": [
+    {
+     "name": "Made in Italy Fund (avec Ghoud)",
+     "entry": "2021",
+     "exit": "2024",
+     "source_url": "https://www.quadriviogroup.com/en/media/press-review/style-capital-snaps-autry-launches-retail-expansion-plan"
+    }
+   ],
+   "ceo": {
+    "name": "Danilo Piarulli",
+    "title": "Directeur général (ex-Golden Goose, nommé en septembre 2026) ; Roberta Benaglia (Style Capital) présidente",
+    "source_url": "https://fashionunited.com/news/people/autry-appoints-danilo-piarulli-as-new-ceo-to-drive-international-growth/2026091574625"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "plus de 110 M€ (3 M€ en 2020, 30 M€ en 2021)",
+     "year": "2023",
+     "source_url": "https://www.quadriviogroup.com/en/media/press-review/style-capital-snaps-autry-launches-retail-expansion-plan"
+    },
+    {
+     "metric": "Valeur de la transaction",
+     "value": "environ 300 M€ (selon WWD)",
+     "year": "2024",
+     "source_url": "https://fashionunited.uk/news/business/style-capital-acquires-majority-stake-in-sneaker-brand-autry/2024031174540"
+    }
+   ],
+   "exit_signals": [
+    {
+     "fact": "Nomination d'un nouveau DG venu de Golden Goose pour accélérer l'international",
+     "date": "2026-09",
+     "source_url": "https://fashionunited.com/news/people/autry-appoints-danilo-piarulli-as-new-ceo-to-drive-international-growth/2026091574625"
+    }
+   ],
+   "notes": "La famille fondatrice Doro conserve 42 %. Croissance très rapide depuis 2020."
+  },
+  {
+   "company": "Monica Vinader",
+   "country": "GB",
+   "secteur": "Joaillerie & horlogerie",
+   "maillon": "Marque",
+   "positionnement": "Premium",
+   "sub_segment": "Joaillerie « affordable luxury » / demi-fine",
+   "hq_city": null,
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Bridgepoint Development Capital IV",
+     "role": "majoritaire",
+     "entry_date": "2023-03",
+     "deal_type": "Capital développement / LBO (fondatrices minoritaires)",
+     "seller": "Piper et Winona Capital",
+     "source_url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-jewellery-brand-monica-vinader",
+     "source_title": "Pinsent Masons advises jewellery brand Monica Vinader on Bridgepoint Development Capital's strategic investment",
+     "source_date": "2023-03-13"
+    },
+    {
+     "name": "Piper",
+     "role": "minoritaire",
+     "entry_date": "2023-04",
+     "deal_type": "Réinvestissement de 8 M£",
+     "seller": null,
+     "source_url": "https://www.theindustry.fashion/?p=230877",
+     "source_title": "Monica Vinader receives £8 million cash injection after impressing investors",
+     "source_date": "2023-04-06"
+    }
+   ],
+   "previous_owners": [
+    {
+     "name": "Piper (premier investissement en 2016) et Winona Capital",
+     "entry": "2016",
+     "exit": "2023",
+     "source_url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-jewellery-brand-monica-vinader"
+    }
+   ],
+   "ceo": {
+    "name": "Monica Vinader",
+    "title": "CEO (Gabriela Vinader directrice générale déléguée / Managing Director)",
+    "source_url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-jewellery-brand-monica-vinader"
+   },
+   "key_figures": [
+    {
+     "metric": "Ventes",
+     "value": "près de 100 M£ (période non précisée)",
+     "year": "2023",
+     "source_url": "https://www.theindustry.fashion/?p=230877"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Les sœurs Vinader conservent une participation minoritaire et dirigent l'entreprise ; le caractère majoritaire de Bridgepoint découle du titre de theindustry.fashion (« majority sale »)."
+  },
+  {
+   "company": "PM Studio Group",
+   "country": "FR",
+   "secteur": "Luxe multi-secteurs",
+   "maillon": "Packaging & PLV",
+   "positionnement": "Luxe & prestige",
+   "sub_segment": "Packaging secondaire, coffrets et objets promotionnels (gifting) pour le luxe, la beauté, la mode, la joaillerie et l'horlogerie",
+   "hq_city": "Paris",
+   "website": null,
+   "siren": "504661992",
+   "funds": [
+    {
+     "name": "Andera Partners (Andera Expansion)",
+     "role": "minoritaire",
+     "entry_date": "2024-11",
+     "deal_type": "Premier LBO / spin-off de RC Group (environ 40 %, indirect)",
+     "seller": "Actionnaires de PM Studio GmbH (RC Group réinvestit en minoritaire selon la presse)",
+     "source_url": "https://rsm.global/france/sites/default/files/media/Corporate%20Finance/20241114_Deal_PMUSTUDIO-VENG_0.pdf",
+     "source_title": "RSM France and RSM Ebner Stolz carried out the vendor tax due diligence for the shareholders of PM Studio GmbH on the investment of Andera Partners",
+     "source_date": "2024-11-20"
+    }
+   ],
+   "previous_owners": [
+    {
+     "name": "RC Group (maison mère avant le spin-off)",
+     "entry": null,
+     "exit": "2024",
+     "source_url": "https://anderapartners.com/en/pm-studio-has-conclude-a-deal-with-andera-partners-to-begin-a-new-development-phase-and-become-a-key-player-in-its-market-consolidation"
+    }
+   ],
+   "ceo": {
+    "name": "Patricia Stranik",
+    "title": "Présidente-directrice générale (cofondatrice avec Sven Döbert)",
+    "source_url": "https://packaging-gateway.com/news/pm-studio-buys-tnt-group"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "plus de 70 M€, croissance annuelle moyenne supérieure à 30 %",
+     "year": null,
+     "source_url": "https://anderapartners.com/en/pm-studio-has-conclude-a-deal-with-andera-partners-to-begin-a-new-development-phase-and-become-a-key-player-in-its-market-consolidation"
+    },
+    {
+     "metric": "CA combiné avec TNT Group",
+     "value": "environ 130 M€, près de 150 salariés",
+     "year": "2026",
+     "source_url": "https://packaging-gateway.com/news/pm-studio-buys-tnt-group"
+    }
+   ],
+   "exit_signals": [
+    {
+     "fact": "Build-up : acquisition de TNT Group (packaging premium beauté et vins & spiritueux, Hong Kong/Paris/New York)",
+     "date": "2026-10",
+     "source_url": "https://packaging-gateway.com/news/pm-studio-buys-tnt-group"
+    }
+   ],
+   "notes": "Groupe franco-allemand né en 2018 du rapprochement de deux sociétés, sorti de RC Group (déjà suivi) en 2024. SIREN 504661992 = PM Studio Paris, présidée par PM Studio Holding SAS (931656839)."
+  },
+  {
+   "company": "PT Torino (Cover50)",
+   "country": "IT",
+   "secteur": "Prêt-à-porter",
+   "maillon": "Marque",
+   "positionnement": "Luxe & prestige",
+   "sub_segment": "Pantalons haut de gamme homme et femme, du tailleur au denim de luxe",
+   "hq_city": "Turin",
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Made in Italy Fund (Quadrivio & Pambianco), via Fine Sun",
+     "role": "majoritaire",
+     "entry_date": "2023-03",
+     "deal_type": "Rachat de 74,4 % d'une société cotée suivi d'une OPA obligatoire",
+     "seller": null,
+     "source_url": "https://fashionunited.de/nachrichten/business/made-in-italy-fonds-will-mehrheit-an-der-premiummarke-pt-torino-erwerben/2023031750737",
+     "source_title": "‚Made in Italy' Fonds will Mehrheit an der Premiummarke PT Torino erwerben",
+     "source_date": "2023-03-17"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Pierangelo Fassino et Edoardo Fassino",
+    "title": "Dirigeants (rôle opérationnel conservé après l'opération, 2023)",
+    "source_url": "https://fashionunited.de/nachrichten/business/made-in-italy-fonds-will-mehrheit-an-der-premiummarke-pt-torino-erwerben/2023031750737"
+   },
+   "key_figures": [
+    {
+     "metric": "Répartition des ventes",
+     "value": "43 % Italie, 57 % export (Japon et États-Unis en tête)",
+     "year": "2023",
+     "source_url": "https://fashionunited.de/nachrichten/business/made-in-italy-fonds-will-mehrheit-an-der-premiummarke-pt-torino-erwerben/2023031750737"
+    },
+    {
+     "metric": "Distribution",
+     "value": "40 pays, 5 showrooms (Milan, Tokyo, Munich, New York, Turin)",
+     "year": null,
+     "source_url": "https://www.quadriviogroup.com/en/funds/made-italy-fund/portfolio/pt-torino"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Toujours listée dans le portefeuille (non cédé) du Lifestyle Fund de Quadrivio. Fonds I ancien (premières participations en 2018) : horizon de sortie proche."
+  },
+  {
+   "company": "Filippo De Laurentiis (Ferrante Brands)",
+   "country": "IT",
+   "secteur": "Prêt-à-porter",
+   "maillon": "Marque",
+   "positionnement": "Luxe & prestige",
+   "sub_segment": "Maille de luxe homme et femme",
+   "hq_city": null,
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Lifestyle Fund II / Made in Italy Fund II (Quadrivio & Pambianco)",
+     "role": "majoritaire",
+     "entry_date": "2024-04",
+     "deal_type": "Rachat majoritaire (51 %), famille vendeuse réinvestie à 49 %",
+     "seller": "Famille Ferrante (fondatrice)",
+     "source_url": "https://www.quadriviogroup.com/en/media/press-releases/lifestyle-fund-ii-buys-filippo-de-laurentiis",
+     "source_title": "Lifestyle Fund II buys Filippo De Laurentiis",
+     "source_date": "2024-04-22"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Filippo Ferrante",
+    "title": "Directeur général (désigné lors de l'opération)",
+    "source_url": "https://www.quadriviogroup.com/en/media/press-releases/lifestyle-fund-ii-buys-filippo-de-laurentiis"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "17 M€ ; EBITDA 3,2 M€",
+     "year": "2023",
+     "source_url": "https://www.quadriviogroup.com/en/media/press-releases/lifestyle-fund-ii-buys-filippo-de-laurentiis"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Société fondée à Pescara en 2011, d'abord en marque blanche ; ventes surtout en multimarque."
+  },
+  {
+   "company": "GCDS",
+   "country": "IT",
+   "secteur": "Prêt-à-porter",
+   "maillon": "Marque",
+   "positionnement": "Premium",
+   "sub_segment": "Streetwear de luxe, collections produites en Italie",
+   "hq_city": null,
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Made in Italy Fund (Quadrivio & Pambianco)",
+     "role": "majoritaire",
+     "entry_date": "2020-11",
+     "deal_type": "Rachat majoritaire, fondateurs conservant une participation significative",
+     "seller": "Giuliano et Giordano Calza (fondateurs)",
+     "source_url": "https://www.quadriviogroup.com/en/media/press-releases/made-italy-fund-acquires-majority-stake-gcds",
+     "source_title": "Made in Italy Fund acquires a majority stake of GCDS",
+     "source_date": "2020-11-12"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Giordano Calza",
+    "title": "CEO et cofondateur (en 2020)",
+    "source_url": "https://www.quadriviogroup.com/en/media/press-releases/made-italy-fund-acquires-majority-stake-gcds"
+   },
+   "key_figures": [],
+   "exit_signals": [],
+   "notes": "Marque fondée en 2015 par les frères Calza ; toujours listée dans le portefeuille non cédé du Lifestyle Fund (page Quadrivio consultée en décembre 2026)."
+  },
+  {
+   "company": "Demeglio",
+   "country": "IT",
+   "secteur": "Joaillerie & horlogerie",
+   "maillon": "Marque",
+   "positionnement": "Luxe & prestige",
+   "sub_segment": "Création et fabrication de bijoux premium et luxe (bracelets et colliers extensibles, céramique), intégrée de l'achat des métaux à la vente B2B et B2B2C",
+   "hq_city": "Turin",
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "EQUITA Smart Capital – ELTIF (EQUITA Capital SGR)",
+     "role": "minoritaire",
+     "entry_date": "2025-05",
+     "deal_type": "Minorité qualifiée de 39,1 % (augmentation de capital et rachat de titres)",
+     "seller": "Associés existants (non nommés)",
+     "source_url": "https://sgr.equita.eu/static/upload/cs-/0001/cs-equita---eltif-investimento-gioielli-demeglio--19052025-_vf.pdf",
+     "source_title": "EQUITA Smart Capital – ELTIF completa l'acquisto di una quota di minoranza qualificata nel capitale di Demeglio",
+     "source_date": "2025-05-19"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Alberto Ansaldi et Luca Stefanini",
+    "title": "Administrateurs délégués",
+    "source_url": "https://sgr.equita.eu/static/upload/cs-/0001/cs-equita---eltif-investimento-gioielli-demeglio--19052025-_vf.pdf"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "28 M€, dont plus de 80 % à l'export ; EBITDA supérieur à 5 M€ ; plus de 60 salariés",
+     "year": null,
+     "source_url": "https://sgr.equita.eu/static/upload/cs-/0001/cs-equita---eltif-investimento-gioielli-demeglio--19052025-_vf.pdf"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Orfèvre historique du district de Valenza, réputé pour ses brevets. Capacité de production doublée d'ici fin 2025 ; croissance externe prévue. Fondée par Roberto Demeglio."
+  }
+ ],
+ "exited": []
+}

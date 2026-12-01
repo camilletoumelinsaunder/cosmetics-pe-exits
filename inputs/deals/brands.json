@@ -20,14 +20,24 @@
           "source_date": "2026-08-06"
         },
         {
-          "name": "Partners Group (acquéreur en cours)",
+          "name": "Partners Group",
           "role": "majoritaire",
-          "entry_date": "2026",
+          "entry_date": "2026-11",
           "deal_type": "LBO secondaire",
           "seller": "Eurazeo Capital IV",
-          "source_url": "https://www.vermoegenszentrum.ch/fr/bourses-et-marches/news/partners-group-feu-vert-europeen-pour-la-majorite-daroma-zone",
-          "source_title": "Partners Group: feu vert européen pour la majorité d'Aroma-Zone",
-          "source_date": "2026-09-24"
+          "source_url": "https://finyear.com/eurazeo-finalise-la-cession-de-sa-participation-dans-aroma-zone/",
+          "source_title": "Eurazeo finalise la cession de sa participation dans Aroma-Zone",
+          "source_date": "2026-11-17"
+        },
+        {
+          "name": "Eurazeo (Eurazeo Capital V)",
+          "role": "minoritaire",
+          "entry_date": "2026-11",
+          "deal_type": "Réinvestissement",
+          "seller": null,
+          "source_url": "https://finyear.com/eurazeo-finalise-la-cession-de-sa-participation-dans-aroma-zone/",
+          "source_title": "Eurazeo finalise la cession de sa participation dans Aroma-Zone",
+          "source_date": "2026-11-17"
         }
       ],
       "previous_owners": [
@@ -73,6 +83,11 @@
           "fact": "Feu vert de la Commission européenne à la prise de majorité de Partners Group",
           "date": "2026-09",
           "source_url": "https://www.vermoegenszentrum.ch/fr/bourses-et-marches/news/partners-group-feu-vert-europeen-pour-la-majorite-daroma-zone"
+        },
+        {
+          "fact": "Eurazeo annonce la finalisation de la cession de sa participation (Eurazeo Capital IV) à Partners Group : 577 M€ de produit brut, dont 228 M€ réinvestis via Eurazeo Capital V et affiliés aux côtés de Partners Group",
+          "date": "2026-11-17",
+          "source_url": "https://finyear.com/eurazeo-finalise-la-cession-de-sa-participation-dans-aroma-zone/"
         }
       ],
       "notes": "Cession en cours (closing non confirmé au moment de la recherche). Eurazeo restera minoritaire via Capital V. Partners Group était déjà prêteur (direct lending) depuis 2021 selon la presse. Valorisation ~2 Md EUR selon presse (FT), non confirmée officiellement."
@@ -122,6 +137,11 @@
           "fact": "Advent a mandaté Jefferies et Goldman Sachs pour une cession potentielle; process à un stade précoce; valorisation visée ~2 Md EUR",
           "date": "2026-04",
           "source_url": "https://www.beautymatter.com/articles/advent-hires-jefferies-goldman-sachs-to-sell-parfums-de-marly"
+        },
+        {
+          "fact": "Reuters : CVC Capital Partners, Cinven et Puig figurent parmi les candidats au rachat ; Puig jugé moins actif ; valorisation possible inférieure à 2 Md€ ; discussions en cours, aucune certitude d'aboutir",
+          "date": "2026-10-28",
+          "source_url": "https://live.euronext.com/en/financial-news/cvc-cinven-puig-eye-luxury-fragrance-maker-parfums-marly-sources-say"
         }
       ],
       "notes": "Deal type 'LBO primaire' déduit (première entrée d'un fonds, rachat au fondateur). Julien Sprecher reste Executive Chairman et Directeur de la création. HQ non confirmé (communiqué daté de Paris)."

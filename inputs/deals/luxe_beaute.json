@@ -382,7 +382,13 @@
     "source_url": "https://fashionunited.uk/news/business/111skin-secures-investment-from-kim-kardashians-skky-partners/2025012379759"
    },
    "key_figures": [],
-   "exit_signals": [],
+   "exit_signals": [
+    {
+     "fact": "The Estée Lauder Companies annonce une prise de participation minoritaire dans 111SKIN (conditions non communiquées) ; le fondateur reste impliqué, Vanessa Goddevrind CEO",
+     "date": "2026-04-29",
+     "source_url": "https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/04-29-2026-213024505"
+    }
+   ],
    "notes": "Fondée en 2012 par le Dr Yannis Alexandrides. Montant et pourcentage non communiqués.",
    "id": "111skin"
   },

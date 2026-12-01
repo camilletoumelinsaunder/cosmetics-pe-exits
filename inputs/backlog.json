@@ -4,12 +4,16 @@
   {
    "name": "Aroma-Zone: inclus, mais closing de la cession à Partners Group non confirmé (en cours au 30/10/2026).",
    "from": "brands.json",
-   "status": "à rechercher"
+   "status": "ajouté",
+   "reason": "closing Partners Group confirmé le 17/11/2026 (Finyear)",
+   "date": "2026-12-01"
   },
   {
    "name": "Essences & Parfums (Grasse): Trajan -> Sagard Europe MidCap (closing 21/05/2026, Houlihan Lokey) — exclu car maison de composition de parfums B2B, pas une marque (https://hl.com/about-us/transactions/trajan-essences-parfums-sagard/).",
    "from": "brands.json",
-   "status": "à rechercher"
+   "status": "ajouté",
+   "reason": "déjà suivi dans le radar",
+   "date": "2026-12-01"
   },
   {
    "name": "Maesa (incubateur de marques, Levallois-Perret/New York): Bain Capital majoritaire depuis avril 2019 (cession par Andera) — exclu car siège principal New York (https://www.premiumbeautynews.com/fr/bain-capital-prend-le-controle-de,14873).",
@@ -94,17 +98,23 @@
   {
    "name": "Diptyque: statut confirmé seulement jusqu'en 2024 (Premium Beauty News).",
    "from": "brands.json",
-   "status": "à rechercher"
+   "status": "ajouté",
+   "reason": "déjà suivi dans le radar",
+   "date": "2026-12-01"
   },
   {
    "name": "Non recherchés faute de budget (limite de recherches web atteinte): L'Occitane (minorités Blackstone/Goldman?), Rituals, Xerjoff, Montale/Mancera, Puressentiel, Pranarôm, Durance, Créations & Parfums, Lorience, T.LeClerc/Innoxa (LJV Capital), Noreva (ACM), Lumene, Maria Nila, Natura Bissé, Laboratorios Babé, Sesderma, Bionike, Deborah Group, Bottega Verde, Diego dalla Palma, Bielenda, Eveline, Rodial, Tropic.",
    "from": "brands.json",
-   "status": "à rechercher"
+   "status": "non confirmé",
+   "reason": "Partiellement traité le 01/12/2026: Lumene (Verdane) ajouté; Deborah Group détenu par Sodalis (industriel, non PE); Natura Bissé et Laboratorios Babé: aucun fonds trouvé; Bottega Verde non trouvé. Les autres noms restent à rechercher.",
+   "date": "2026-12-01"
   },
   {
    "name": "Lessonia (Saint-Thonan, façonnier cosmétique/ingrédients, ~30 M€): MBO mars 2023 mené par Sébastien Guillotin; présence de fonds (Bpifrance? BNP?) non confirmée",
    "from": "cdmo.json",
-   "status": "à rechercher"
+   "status": "non confirmé",
+   "reason": "MBO de mars 2023 confirmé (Le Journal des Entreprises); présence de Bpifrance, NewAlpha Verto et BNP Paribas Développement citée seulement par des agrégateurs (MergerLinks, CB Insights) non lisibles.",
+   "date": "2026-12-01"
   },
   {
    "name": "La Phocéenne de Cosmétique (Azulis Capital + BNP Paribas Développement, OBO 2021): exclue car propriétaire de marques (Le Petit Olivier, Lovea, Laboratoires Vendôme, Laboratoires de Biarritz), pas façonnier",
@@ -119,7 +129,9 @@
   {
    "name": "Cosmogen (Weinberg Capital Partners majoritaire depuis 12/2024, BNP Paribas Dév.): fabricant de packaging/applicateurs, hors périmètre façonnier",
    "from": "cdmo.json",
-   "status": "à rechercher"
+   "status": "ajouté",
+   "reason": "déjà suivi dans le radar",
+   "date": "2026-12-01"
   },
   {
    "name": "Laboratoires Gilbert / Groupe Gilbert: actionnariat familial (Financière Batteur), aucun fonds trouvé",
@@ -164,7 +176,9 @@
   {
    "name": "Arcade Beauty (Socoplan, échantillons): recapitalisation par prêteurs/actionnaires, identité des fonds non confirmée",
    "from": "cdmo.json",
-   "status": "à rechercher"
+   "status": "ajouté",
+   "reason": "déjà suivi dans le radar",
+   "date": "2026-12-01"
   },
   {
    "name": "Cosmo International Fragrances: aucune présence PE trouvée",
@@ -234,7 +248,9 @@
   {
    "name": "Lessonia: reprise par les managers en 2023 (CEO Sébastien Guillotin), fonds éventuel non identifié",
    "from": "ingredients_packaging.json",
-   "status": "à rechercher"
+   "status": "non confirmé",
+   "reason": "Idem: fonds cités par des agrégateurs non lisibles, aucune page de fonds ou communiqué lu.",
+   "date": "2026-12-01"
   },
   {
    "name": "Alban Muller: racheté par Croda (coté) – exclu",
@@ -284,7 +300,9 @@
   {
    "name": "Bontoux (huiles essentielles): CFNEWS évoque sortie de Cerea Partenaire vers Unigrains, non confirmé par source lisible",
    "from": "ingredients_packaging.json",
-   "status": "à rechercher"
+   "status": "non confirmé",
+   "reason": "Seul un extrait CFNEWS de 2016 cite l'entrée d'Unigrains; aucune page Unigrains ni communiqué lisible trouvé, détention actuelle inconnue.",
+   "date": "2026-12-01"
   },
   {
    "name": "Agriland (Grasse): capital développement juin 2024, investisseurs non visibles",
@@ -349,11 +367,107 @@
   {
    "name": "Aroma-Zone: marque (exclue selon consigne), LBO bis Partners Group 2026",
    "from": "ingredients_packaging.json",
-   "status": "à rechercher"
+   "status": "ajouté",
+   "reason": "closing Partners Group confirmé le 17/11/2026 (Finyear)",
+   "date": "2026-12-01"
   },
   {
    "name": "Iléos (Oaktree): groupe démantelé (Axilone, Alliora Coffrets cédés)",
    "from": "ingredients_packaging.json",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Elemis: déjà suivi en carve-out (L'Occitane → PAI, closing attendu T1 2027)",
+   "from": "refresh-2026-12-01",
+   "status": "non confirmé",
+   "reason": "déjà suivi en carve-out (L'Occitane → PAI, closing attendu T1 2027)",
+   "date": "2026-12-01"
+  },
+  {
+   "name": "Beauty Success Group (parfumeries, Brive): Ouest Croissance et Océan Participations minoritaires depuis 2008 (LSA, Unquote), détention actuelle à confirmer",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Compagnie Léa Nature: Bpifrance, Unexo et Esfin Gestion (Bio Filières Durables) minoritaires (< 10 % à eux trois, sept. 2024, LSA): à évaluer si une minorité aussi faible entre dans le périmètre",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Lampe Berger (parfum d'intérieur): LBO ter cité par CFNEWS, fonds actuel non confirmé; périmètre parfum d'intérieur à valider",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Atlantic Nature (Bretagne): OBO avec trois fonds (CFNEWS), mais compléments alimentaires plutôt que cosmétique: à vérifier",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Agriland (Grasse, extraits naturels): nouveaux fonds cités par CFNEWS, investisseurs non identifiés",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Obagi Medical: Bridgepoint (accord juin 2026, jusqu'à 460 M USD), siège aux États-Unis: hors Europe, à reconsidérer",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Roberto Cavalli: acheteur = Marquee Brands (plateforme de licences contrôlée par des fonds Neuberger Berman), contrôle PE indirect et closing non confirmé",
+   "from": "refresh-2026-12-01",
+   "status": "non confirmé",
+   "reason": "acheteur = Marquee Brands (plateforme de licences contrôlée par des fonds Neuberger Berman), contrôle PE indirect et closing non confirmé",
+   "date": "2026-12-01"
+  },
+  {
+   "name": "Zimmermann: prêt-à-porter de luxe australien, Advent International majoritaire depuis août 2023 (Style Capital minoritaire) ; nouveau DG Roberto Eggs en mai 2026. Hors Europe, à décider",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Jacquemus: Sandbridge Capital aurait acquis environ 5 % (mars 2026, selon Modaes), L'Oréal à 10 % ; fondateur majoritaire. Participation de fonds trop faible, à surveiller",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Holding Moda (16-17 façonniers italiens de maille et maroquinerie, 310 M€ de CA en 2023): contrôlée par Hind (Claudio Rovere). Hind est-il un fonds de PE ? à confirmer",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Cleor (chaîne de bijouteries): 21 Centrale Partners majoritaire selon des titres CFNEWS ; actionnariat actuel à confirmer par une source lisible",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Rebeya et Rougj: participations du Made in Italy Fund (page Quadrivio) ; secteur et date d'entrée à vérifier",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "A & B Couture: Innovafonds + BNP Paribas Développement (déjà suivi sous A&B Couture) ; vérifier s'il s'agit d'une nouvelle opération",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Missoma (joaillerie, Londres): Capital Generation Partners depuis 2019 ; nature de la participation et statut actuel non confirmés",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Groupe Gemme (bijoux d'occasion, Lyon): LBO bis en octobre 2026 avec Garibaldi Participations (filiale de banque) minoritaire ; actionnaire majoritaire non nommé, hors PE probable",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Jott (doudounes, Marseille): ex-L Catterton (2021), reprise à la barre par Amoniss : hors périmètre PE, à marquer",
+   "from": "refresh-2026-12-01",
+   "status": "à rechercher"
+  },
+  {
+   "name": "Balibaris: redressement judiciaire en janvier 2026, actionnariat (family office, ECP ?) non confirmé",
+   "from": "refresh-2026-12-01",
    "status": "à rechercher"
   }
  ]

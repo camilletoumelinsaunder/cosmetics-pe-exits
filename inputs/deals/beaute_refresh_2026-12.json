@@ -1,0 +1,332 @@
+{
+ "companies": [
+  {
+   "company": "Lumene Group (Lumene, Cutrin, Ida Warg Beauty)",
+   "country": "FI",
+   "secteur": "Beauté & parfum",
+   "maillon": "Marque",
+   "positionnement": "Grand public",
+   "sub_segment": "Soin, maquillage et capillaire nordiques",
+   "hq_city": "Espoo",
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Verdane (Freya X)",
+     "role": "majoritaire",
+     "entry_date": "2021",
+     "deal_type": "LBO",
+     "seller": "Langholm Capital (selon sources secondaires non lues)",
+     "source_url": "https://storage.mfn.se/fe68b491-6ba8-4880-8db6-ac4b9ae99cdb/250228-creades-investerar-i-skonhetsbolaget-lumene-group.pdf",
+     "source_title": "Creades investerar i skönhetsbolaget Lumene Group",
+     "source_date": "2025-02-28"
+    },
+    {
+     "name": "Creades",
+     "role": "minoritaire",
+     "entry_date": "2025-02",
+     "deal_type": "Rachat de titres (20 %)",
+     "seller": "Verdane",
+     "source_url": "https://storage.mfn.se/fe68b491-6ba8-4880-8db6-ac4b9ae99cdb/250228-creades-investerar-i-skonhetsbolaget-lumene-group.pdf",
+     "source_title": "Creades investerar i skönhetsbolaget Lumene Group",
+     "source_date": "2025-02-28"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Adrian Innergård",
+    "title": "VD (CEO), recruté en 2023",
+    "source_url": "https://storage.mfn.se/fe68b491-6ba8-4880-8db6-ac4b9ae99cdb/250228-creades-investerar-i-skonhetsbolaget-lumene-group.pdf"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "102 M EUR (préliminaire), +8 % proforma",
+     "year": "2024",
+     "source_url": "https://storage.mfn.se/fe68b491-6ba8-4880-8db6-ac4b9ae99cdb/250228-creades-investerar-i-skonhetsbolaget-lumene-group.pdf"
+    },
+    {
+     "metric": "EBIT",
+     "value": "Un peu plus de 8 M EUR (hors amortissement du goodwill, estimé)",
+     "year": "2024",
+     "source_url": "https://storage.mfn.se/fe68b491-6ba8-4880-8db6-ac4b9ae99cdb/250228-creades-investerar-i-skonhetsbolaget-lumene-group.pdf"
+    }
+   ],
+   "exit_signals": [
+    {
+     "fact": "Verdane réalise partiellement son investissement en cédant 20 % à Creades (société d'investissement cotée), tout en restant majoritaire",
+     "date": "2025-02-28",
+     "source_url": "https://storage.mfn.se/fe68b491-6ba8-4880-8db6-ac4b9ae99cdb/250228-creades-investerar-i-skonhetsbolaget-lumene-group.pdf"
+    }
+   ],
+   "notes": "Groupe beauté nordique (Lumene, Cutrin, Ida Warg Beauty), siège à Espoo; Verdane majoritaire depuis 2021, Creades 20 % depuis 2025 (conseil de Verdane: Krogerus)."
+  },
+  {
+   "company": "Maria Nila",
+   "country": "SE",
+   "secteur": "Beauté & parfum",
+   "maillon": "Marque",
+   "positionnement": "Premium",
+   "sub_segment": "Soins capillaires vegan (salons et retail)",
+   "hq_city": null,
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "L Catterton (fonds Europe)",
+     "role": "minoritaire",
+     "entry_date": "2023-09",
+     "deal_type": "Capital-développement (minorité significative)",
+     "seller": "Famille Wikström (fondateurs)",
+     "source_url": "https://beautymatter.com/articles/l-catterton-takes-minority-stake-in-maria-nila",
+     "source_title": "L Catterton Takes Minority Stake in Maria Nila",
+     "source_date": "2023-09-07"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Marcus Wikström",
+    "title": "CEO",
+    "source_url": "https://beautymatter.com/articles/l-catterton-takes-minority-stake-in-maria-nila"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "45 M EUR",
+     "year": "2022",
+     "source_url": "https://beautymatter.com/articles/l-catterton-takes-minority-stake-in-maria-nila"
+    },
+    {
+     "metric": "autre",
+     "value": "Distribuée dans 45 pays; usine propre en Suède",
+     "year": "2023",
+     "source_url": "https://beautymatter.com/articles/l-catterton-takes-minority-stake-in-maria-nila"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Marque suédoise fondée en 1999 par Ann et Ulf Wikström; L Catterton Europe a pris une minorité significative en septembre 2023."
+  },
+  {
+   "company": "Berioska (Babaria)",
+   "country": "ES",
+   "secteur": "Beauté & parfum",
+   "maillon": "Marque",
+   "positionnement": "Grand public",
+   "sub_segment": "Cosmétique et hygiène grand public",
+   "hq_city": "Cheste (Valence)",
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Corpfin Capital",
+     "role": "majoritaire",
+     "entry_date": "2019-12",
+     "deal_type": "LBO primaire",
+     "seller": "Ricardo Eusebio Soucase Villar (propriétaire, conserve une minorité)",
+     "source_url": "https://www.alimarket.es/nonfood/noticia_amp/308200/corpfin-capital-adquiere-berioska-para-impulsar--babaria--en-el-exterior",
+     "source_title": "Corpfin Capital adquiere Berioska para impulsar 'Babaria' en el exterior",
+     "source_date": "2019-12-23"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Gerd Loewen",
+    "title": "Consejero delegado (entré comme actionnaire en 2019)",
+    "source_url": "https://www.alimarket.es/nonfood/noticia_amp/308200/corpfin-capital-adquiere-berioska-para-impulsar--babaria--en-el-exterior"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "51,15 M EUR",
+     "year": "2018",
+     "source_url": "https://www.alimarket.es/nonfood/noticia_amp/308200/corpfin-capital-adquiere-berioska-para-impulsar--babaria--en-el-exterior"
+    },
+    {
+     "metric": "CA",
+     "value": "> 55 M EUR attendus",
+     "year": "2019",
+     "source_url": "https://www.alimarket.es/nonfood/noticia_amp/308200/corpfin-capital-adquiere-berioska-para-impulsar--babaria--en-el-exterior"
+    },
+    {
+     "metric": "effectif",
+     "value": "Près de 250 salariés; filiales en Colombie, au Mexique et au Pérou",
+     "year": "2019",
+     "source_url": "https://capital-riesgo.es/es/articles/corpfin-capital-entra-en-el-accionariado-de-babaria/"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Fabricant espagnol de cosmétiques et produits d'hygiène (marque Babaria), fondé en 1981; Corpfin Capital majoritaire depuis décembre 2019."
+  },
+  {
+   "company": "Groupe PBI (Probeautic Institut)",
+   "country": "FR",
+   "secteur": "Beauté & parfum",
+   "maillon": "Distribution & retail",
+   "positionnement": "Premium",
+   "sub_segment": "Conception et distribution de produits et équipements pour instituts, spas et bien-être (plus de 40 % en marque propre)",
+   "hq_city": null,
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Initiative & Finance",
+     "role": null,
+     "entry_date": "2023-07",
+     "deal_type": "OBO",
+     "seller": "Famille Rebibou (fondateurs, réinvestissent)",
+     "source_url": "https://www.initiative-finance.com/participation/pbi-2/",
+     "source_title": "PBI — Initiative & Finance (fiche participation)",
+     "source_date": null
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Bruno Rebibou",
+    "title": "Président et fondateur (1996)",
+    "source_url": "https://www.initiative-finance.com/participation/pbi-2/"
+   },
+   "key_figures": [],
+   "exit_signals": [],
+   "notes": "Groupe varois (région PACA) fondé en 1996; Initiative & Finance accompagne un OBO depuis juillet 2023; implanté en France et en Suisse."
+  },
+  {
+   "company": "VeraLab (Estetista Cinica)",
+   "country": "IT",
+   "secteur": "Beauté & parfum",
+   "maillon": "Marque",
+   "positionnement": "Premium",
+   "sub_segment": "Soin et cosmétique digitale (DNVB) avec boutiques propres",
+   "hq_city": null,
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Peninsula Capital",
+     "role": "minoritaire",
+     "entry_date": "2024-01",
+     "deal_type": "Capital-développement (30 %)",
+     "seller": null,
+     "source_url": "https://beautymatter.com/articles/peninsula-capital-takes-minority-stake-in-veralab",
+     "source_title": "Peninsula Capital Takes Minority Stake in VeraLab",
+     "source_date": "2024-01-10"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Mauro Marcolin",
+    "title": "CEO",
+    "source_url": "https://beautymatter.com/articles/peninsula-capital-takes-minority-stake-in-veralab"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "70 M EUR attendus (+20 %)",
+     "year": "2023",
+     "source_url": "https://beautymatter.com/articles/peninsula-capital-takes-minority-stake-in-veralab"
+    },
+    {
+     "metric": "autre",
+     "value": "Valorisation d'environ 130 M EUR (selon l'article)",
+     "year": "2024",
+     "source_url": "https://beautymatter.com/articles/peninsula-capital-takes-minority-stake-in-veralab"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Marque italienne fondée par Cristina Fogazzi (« Estetista Cinica »), boutiques à Milan et Rome, distribuée chez Rinascente, Pinalli, Naima et en pharmacie; Peninsula a pris 30 % de la holding Reforme en 2024."
+  },
+  {
+   "company": "La Bottega (La Bottega Collective)",
+   "country": "IT",
+   "secteur": "Beauté & parfum",
+   "maillon": "Distribution & retail",
+   "positionnement": "Luxe & prestige",
+   "sub_segment": "Produits d'accueil cosmétiques sous licence pour l'hôtellerie de luxe",
+   "hq_city": "Senigallia (environs)",
+   "website": null,
+   "siren": null,
+   "funds": [
+    {
+     "name": "Three Hills",
+     "role": "minoritaire",
+     "entry_date": "2024-05",
+     "deal_type": "Capital préférentiel et equity (~115 M EUR)",
+     "seller": "The Equity Club (entré en 2019)",
+     "source_url": "https://www.hospitalitynet.org/news/4122087/three-hills-announces-latest-investment-from-1-billion-fund-in-leading-italian-amenities-player-in-the-luxury-hospitality-sector-la-bottega",
+     "source_title": "Three Hills announces latest investment from €1 billion fund in leading Italian amenities player in the luxury hospitality sector, La Bottega",
+     "source_date": "2024-05-24"
+    }
+   ],
+   "previous_owners": [
+    {
+     "name": "The Equity Club",
+     "entry": "2019",
+     "exit": "2024",
+     "source_url": "https://www.hospitalitynet.org/news/4122087/three-hills-announces-latest-investment-from-1-billion-fund-in-leading-italian-amenities-player-in-the-luxury-hospitality-sector-la-bottega"
+    }
+   ],
+   "ceo": null,
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "125,6 M EUR",
+     "year": "2023",
+     "source_url": "https://www.hospitalitynet.org/news/4122087/three-hills-announces-latest-investment-from-1-billion-fund-in-leading-italian-amenities-player-in-the-luxury-hospitality-sector-la-bottega"
+    },
+    {
+     "metric": "autre",
+     "value": "Environ 10 000 hôtels clients; licences Diptyque, Etro, Santa Maria Novella, Natura Bissé, Malin+Goetz…",
+     "year": "2024",
+     "source_url": "https://www.hospitalitynet.org/news/4122087/three-hills-announces-latest-investment-from-1-billion-fund-in-leading-italian-amenities-player-in-the-luxury-hospitality-sector-la-bottega"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Spécialiste italien des produits d'accueil (cosmétiques sous licence) pour hôtels de luxe, fondé en 1981; Three Hills entre en 2024, l'entrepreneur Tommaso Pacini consolide la majorité."
+  },
+  {
+   "company": "Evoluderm",
+   "country": "FR",
+   "secteur": "Beauté & parfum",
+   "maillon": "Marque",
+   "positionnement": "Grand public",
+   "sub_segment": "Hygiène-beauté « mass premium » (visage, corps, cheveux)",
+   "hq_city": "Gennevilliers",
+   "website": null,
+   "siren": "451020549",
+   "funds": [
+    {
+     "name": "NextStage AM (NextStage Evergreen, FPCI Pépites & Territoires by AXA et NextStage AM, NextStage Capital Entrepreneur)",
+     "role": "minoritaire",
+     "entry_date": "2026-01",
+     "deal_type": "Capital-développement (27 M EUR)",
+     "seller": null,
+     "source_url": "https://nextstage-am.com/wp-content/uploads/2026/01/CP-Evoluderm-acteur-de-reference-francais-de-lhygiene-beaute-sallie-a-NextStage-AM-26012026.pdf",
+     "source_title": "Evoluderm, acteur de référence français de l'hygiène-beauté, s'allie à NextStage AM pour accélérer sa croissance avec un investissement de 27M€",
+     "source_date": "2026-01-26"
+    }
+   ],
+   "previous_owners": [],
+   "ceo": {
+    "name": "Nathalie Aiach",
+    "title": "Dirigeante et co-fondatrice (avec Gabriel Aiach)",
+    "source_url": "https://nextstage-am.com/wp-content/uploads/2026/01/CP-Evoluderm-acteur-de-reference-francais-de-lhygiene-beaute-sallie-a-NextStage-AM-26012026.pdf"
+   },
+   "key_figures": [
+    {
+     "metric": "CA",
+     "value": "Près de 40 M EUR (triplé en trois ans)",
+     "year": "2025",
+     "source_url": "https://nextstage-am.com/wp-content/uploads/2026/01/CP-Evoluderm-acteur-de-reference-francais-de-lhygiene-beaute-sallie-a-NextStage-AM-26012026.pdf"
+    },
+    {
+     "metric": "effectif",
+     "value": "Une cinquantaine de collaborateurs; distribuée dans plus de 100 pays",
+     "year": "2026",
+     "source_url": "https://nextstage-am.com/wp-content/uploads/2026/01/CP-Evoluderm-acteur-de-reference-francais-de-lhygiene-beaute-sallie-a-NextStage-AM-26012026.pdf"
+    }
+   ],
+   "exit_signals": [],
+   "notes": "Marque française fondée en 2004 par Nathalie et Gabriel Aiach (actionnaires majoritaires); NextStage AM minoritaire depuis janvier 2026. SIREN: société C2J (sigle EVOLUDERM), Gennevilliers, NAF 46.45Z."
+  }
+ ],
+ "exited": []
+}
